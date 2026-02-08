@@ -1,0 +1,112 @@
+/* General Reset */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #c1a0e0;
+    color: white;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+/* Navbar: Always in a line, always on the right */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+    display: flex;
+    flex-direction: row; /* Keeps it in a line */
+    justify-content: flex-end; /* Stays in right corner */
+    flex-wrap: nowrap; /* Prevents stacking on mobile */
+}
+
+nav li {
+    margin: 0 0.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Main Content responsiveness */
+main {
+    padding: 2rem 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 4rem; 
+}
+
+/* Responsive Images */
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #939394;
+    border-radius: 8px;
+}
+
+/* Grid for Templates */
+.templates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Responsive Form */
+form {
+    width: 100%;
+    max-width: 500px; /* Better for laptop */
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box; /* Ensures padding doesn't break layout */
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 0.7rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+footer {
+    background-color: #8a33c8;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+}
+
+/* Mobile Adjustments (Excluding Navbar) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.4rem;
+    }
+    
+    header p {
+        font-size: 0.9rem;
+    }
+
+    /* Keeps Navbar small but in line on phone */
+    nav a {
+        font-size: 0.75rem; 
+        padding: 0.2rem;
+    }
+
+    .template-item {
+        margin-bottom: 1rem;
+    }
+}
